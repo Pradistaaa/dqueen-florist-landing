@@ -26,7 +26,7 @@ const P=[
 const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t||"(BLT) Halo, saya serius mau memesan produk dQueen Florist. Apakah bisa dibantu?");
 const rp=n=>"Rp "+n.toLocaleString("id-ID");
 document.querySelectorAll("a.wa").forEach(a=>{a.href=wa();a.target="_blank";a.rel="noopener"});
-{const a=document.getElementById("promoWa");a.href=wa("Halo dQueen Florist, saya ingin klaim promo Kejutan Disc 10% untuk semua produk.");a.target="_blank";a.rel="noopener"}
+{const a=document.getElementById("promoWa");a.href=wa(" (BLT) Halo dQueen Florist, saya ingin klaim promo Kejutan Disc 10% untuk semua produk.");a.target="_blank";a.rel="noopener"}
 document.querySelectorAll("img[data-i]").forEach(m=>m.src=I[m.dataset.i]);
 document.getElementById("n").textContent=P.length;
 document.getElementById("mn").textContent=rp(Math.min(...P.map(x=>x.p)));
@@ -43,7 +43,7 @@ function mix(list){
 
 function draw(){
  tabs.innerHTML=Object.keys(C).map(k=>`<button aria-pressed="${k===cur}" data-k="${k}">${C[k]}</button>`).join("");
- grid.innerHTML=(cur==="all"?mix(P):P.filter(x=>x.c===cur)).map(x=>`<article class="card"><div class="im${x.w?" wb":""}"><img loading="lazy" src="${I[x.i]}" alt="${x.n}"></div><div class="bd"><h3>${x.n}</h3><small>${x.d||C[x.c]}</small><div class="price">${rp(x.p)}${x.u?" / "+x.u:""}</div><a class="btn" target="_blank" rel="noopener" href="${wa("Halo dQueen Florist, saya tertarik dengan "+x.n+" ("+rp(x.p)+"). Apakah masih tersedia?")}">Pesan sekarang</a></div></article>`).join("");
+ grid.innerHTML=(cur==="all"?mix(P):P.filter(x=>x.c===cur)).map(x=>`<article class="card"><div class="im${x.w?" wb":""}"><img loading="lazy" src="${I[x.i]}" alt="${x.n}"></div><div class="bd"><h3>${x.n}</h3><small>${x.d||C[x.c]}</small><div class="price">${rp(x.p)}${x.u?" / "+x.u:""}</div><a class="btn" target="_blank" rel="noopener" href="${wa("(BLT) Halo dQueen Florist, saya tertarik dengan "+x.n+" ("+rp(x.p)+"). Apakah masih tersedia?")}">Pesan sekarang</a></div></article>`).join("");
 }
 tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;draw()}});
 draw();

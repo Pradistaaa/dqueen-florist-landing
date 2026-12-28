@@ -31,7 +31,6 @@ const P=[
 {n:"Pita Peresmian 2 Warna",c:"resmi",p:165000,f:"pita-peresmian-165",w:1},
 {n:"Pita Peresmian 3 Warna",c:"resmi",p:185000,f:"pita-peresmian-185",w:1},
 {n:"Pita Peresmian Juntai",c:"resmi",p:210000,f:"pita-peresmian-210",w:1},
-{n:"Pita Tanpa Tulang",c:"dekor",p:160000,f:"pita-tanpa-tulang-160",w:1,d:"Ukuran 40 cm"},
 {n:"Pita Spon",c:"dekor",p:250000,f:"pita-spon-250",w:1,d:"60 × 40 cm"},
 {n:"Pita Tulle",c:"dekor",p:250000,f:"pita-tulle-250",w:1,d:"40 × 30 cm"},
 {n:"Pita Motor Spunbond",c:"kendaraan",p:180000,f:"pita-motor-spunbond-180",w:1,d:"35 × 45 cm"},
@@ -41,7 +40,7 @@ const P=[
 {n:"Buket Gerbera",c:"buket",p:199000,f:"bunga-gerbera-199",w:1,d:"10 tangkai"},
 {n:"Buket Wisuda Boneka",c:"buket",p:250000,f:"bunga-boneka-250",w:1},
 {n:"Buket Bunga Fresh",c:"buket",p:250000,f:"bunga-fresh-250",w:1},
-{n:"Buket Gerbera Mix",c:"buket",p:250000,f:"bunga-gerbera-mix-250",w:1}];
+{n:"Buket Gerbera Mix",c:"buket",p:150000,f:"bunga-gerbera-mix-150",w:1,d:"Bunga fresh Garbera 3 tangkai"}];
 const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t||"(BLT) Halo, saya serius mau memesan produk dQueen Florist. Apakah bisa dibantu?");
 const rp=n=>"Rp "+n.toLocaleString("id-ID");
 const src=x=>x.f?F+x.f+".jpg":I[x.i];

@@ -37,6 +37,12 @@ const { title, description } = Astro.props;
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script is:inline>
+      try {
+        var t = localStorage.getItem('dq-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href="https://dqueenfloristjakarta.com/" />

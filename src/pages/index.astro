@@ -10,11 +10,20 @@ import Layout from "../layouts/Layout.astro";
  <div class="wrap">
   <div class="top">
    <a class="logo" href="#atas"><i class="lg" aria-hidden="true"></i>dQueen <em>Florist</em></a>
-   <nav><a href="#koleksi">Koleksi</a><a href="#cara-pesan">Cara pesan</a><a href="#kontak">Kontak</a><a class="btn gold wa" href="#">Pesan</a></nav>
+   <nav>
+    <a href="#koleksi">Koleksi</a>
+    <a href="#cara-pesan">Cara pesan</a>
+    <a href="#kontak">Kontak</a>
+    <button type="button" class="thbtn" id="themeBtn" aria-label="Ganti tema terang atau gelap" title="Ganti tema">
+     <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+     <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <a class="btn gold wa" href="#">Pesan</a>
+   </nav>
   </div>
   <div class="hg">
    <div>
-    <h1>Bunga indah untuk setiap momen berharga</h1>
+    <h1>Bunga indah untuk setiap <em>momen berharga</em></h1>
     <p class="lead">Standing flower, bunga box, hampers buah, hingga pita peresmian dan pita mobil. Dirangkai rapi dari Cideng, Jakarta Pusat.</p>
     <div class="cta"><a class="btn gold wa" href="#">Pesan via WhatsApp</a><a class="btn line" href="#koleksi">Lihat koleksi</a></div>
     <div class="facts"><div><b id="n">21</b>pilihan rangkaian</div><div><b id="mn">Rp 35.000</b>harga mulai dari</div><div><b>Custom</b>warna &amp; ukuran</div></div>
@@ -31,7 +40,7 @@ import Layout from "../layouts/Layout.astro";
 <main>
 <section id="koleksi">
  <div class="wrap">
-  <div class="promo">
+  <div class="promo rv">
    <div class="pn"><small>Penawaran spesial</small><b>10%</b><span>DISC</span></div>
    <div class="pt">
     <h3>Kejutan Disc 10% untuk semua produk</h3>
@@ -49,7 +58,7 @@ import Layout from "../layouts/Layout.astro";
 <section class="why">
  <div class="wrap">
   <div class="head"><h2>Dirangkai rapi untuk momen yang tidak terulang</h2></div>
-  <div class="wg">
+  <div class="wg rv">
    <div><h3>Rangkaian mewah</h3><p>Bunga segar dan artifisial pilihan, ditata dengan pita dan kemasan yang elegan.</p></div>
    <div><h3>Bisa disesuaikan</h3><p>Warna, tulisan ucapan, dan ukuran bisa Anda bicarakan langsung lewat chat.</p></div>
    <div><h3>Pesan lewat WhatsApp</h3><p>Tanpa ribet. Kirim foto pilihan Anda, kami balas dan bantu sampai selesai.</p></div>
@@ -60,7 +69,7 @@ import Layout from "../layouts/Layout.astro";
 <section id="cara-pesan">
  <div class="wrap">
   <div class="head"><h2>Cara pesan</h2></div>
-  <ol class="steps">
+  <ol class="steps rv">
    <li><b>Pilih rangkaian</b><span>Lihat koleksi di atas dan tentukan yang paling cocok.</span></li>
    <li><b>Chat kami</b><span>Tekan tombol Pesan, pesan otomatis sudah terisi.</span></li>
    <li><b>Konfirmasi detail</b><span>Sebutkan tanggal, alamat tujuan, dan ucapan yang diinginkan.</span></li>
@@ -70,7 +79,7 @@ import Layout from "../layouts/Layout.astro";
 </section>
 
 <section class="site">
- <div class="wrap"><div class="in">
+ <div class="wrap"><div class="in rv">
   <h2>Lihat katalog lengkap kami</h2>
   <p>Kunjungi juga official website kami untuk produk dan katalog lengkapnya.</p>
   <a class="btn gold" href="https://www.dqueen-florist.com/" target="_blank" rel="noopener">Kunjungi official website</a>
@@ -79,7 +88,7 @@ import Layout from "../layouts/Layout.astro";
 </section>
 
 <section class="contact" id="kontak">
- <div class="wrap cg">
+ <div class="wrap cg rv">
   <div>
    <h2>Kunjungi dan hubungi kami</h2>
    <h3>Alamat</h3>
@@ -98,7 +107,27 @@ import Layout from "../layouts/Layout.astro";
 <footer><div class="fl"><i class="lg" aria-hidden="true"></i><span>dQueen <em>Florist</em></span></div>© 2026 dQueen Florist. Jl. Petojo Selatan XII No.25, Cideng, Jakarta Pusat.</footer>
 
 <div class="wm">Developed by <b>Pradista</b></div>
-<a class="fab wa" href="#" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.600-1.200-3s.7-2.100 1-2.400c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.600.2.300.7 1.200 1.500 1.900 1 .9 1.800 1.200 2.100 1.300.3.100.4.100.6-.1l.8-1c.2-.3.4-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.500Z"/></svg></a>
+<button type="button" class="btt" id="btt" aria-label="Kembali ke atas" title="Kembali ke atas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></button>
+<a class="fab wa" href="#" aria-label="Chat WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.600-1.200-3s.7-2.100 1-2.400c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.600.2.300.7 1.200 1.500 1.900 1 .9 1.800 1.200 2.100 1.300.3.100.4.100.6-.1l.8-1c.2-.3.4-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.500Z"/></svg><span class="fabt">Chat WA</span></a>
+
+<dialog class="lb" id="lb" aria-labelledby="lbTitle">
+ <div class="lbin">
+  <button type="button" class="lbx" id="lbClose" aria-label="Tutup pratinjau">&times;</button>
+  <div class="lbim" id="lbImWrap">
+   <img id="lbImg" src="" alt="" />
+   <button type="button" class="lbnav prev" id="lbPrev" aria-label="Produk sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+   <button type="button" class="lbnav next" id="lbNext" aria-label="Produk berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+  <div class="lbbd">
+   <span class="lbcat" id="lbCat"></span>
+   <h3 id="lbTitle"></h3>
+   <div class="lbdesc" id="lbDesc"></div>
+   <div class="lbprice" id="lbPrice"></div>
+   <a class="btn gold" id="lbWa" target="_blank" rel="noopener" href="#">Pesan via WhatsApp</a>
+   <p class="lbnote">Bisa custom warna, ukuran, dan kartu ucapan langsung lewat chat.</p>
+  </div>
+ </div>
+</dialog>
 
 
   <script>

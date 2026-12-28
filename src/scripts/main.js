@@ -25,7 +25,7 @@ const P=[
 {n:"Simbolis Kunci",c:"dekor",p:150000,u:"pcs",i:14},
 {n:"Simbolis Papan Cek",c:"dekor",p:50000,u:"pcs",i:15,d:"Ukuran A3"},
 // produk baru
-{n:"Pita Peresmian Satu Pompom",c:"resmi",p:120000,f:"pita-peresmian-120",w:1},
+{n:"Pita Peresmian Satu Pompom",c:"resmi",p:50000,f:"pita-peresmian-50",w:1,fit:1,d:"Pita peresmian berbahan spon\n1 warna 50.000\n2 warna 60.000\n3 warna 70.000"},
 {n:"Pita Peresmian Donut",c:"resmi",p:125000,f:"pita-peresmian-donut-125",w:1},
 {n:"Pita Peresmian 1 Warna",c:"resmi",p:145000,f:"pita-peresmian-145",w:1},
 {n:"Pita Peresmian 2 Warna",c:"resmi",p:165000,f:"pita-peresmian-165",w:1},
@@ -55,7 +55,7 @@ P.sort((a,b)=>a.p-b.p); // termurah ke termahal
 
 function draw(){
  tabs.innerHTML=Object.keys(C).map(k=>`<button aria-pressed="${k===cur}" data-k="${k}">${C[k]}</button>`).join("");
- grid.innerHTML=(cur==="all"?P:P.filter(x=>x.c===cur)).map(x=>`<article class="card"><div class="im${x.w?" wb":""}"><img loading="lazy" src="${src(x)}" alt="${x.n}"></div><div class="bd"><h3>${x.n}</h3><small>${x.d||C[x.c]}</small><div class="price">${rp(x.p)}${x.u?" / "+x.u:""}</div><a class="btn" target="_blank" rel="noopener" href="${wa("(BLT) Halo dQueen Florist, saya tertarik dengan "+x.n+" ("+rp(x.p)+"). Apakah masih tersedia?")}">Pesan sekarang</a></div></article>`).join("");
+ grid.innerHTML=(cur==="all"?P:P.filter(x=>x.c===cur)).map(x=>`<article class="card"><div class="im${x.w?" wb":""}${x.fit?" fit":""}"><img loading="lazy" src="${src(x)}" alt="${x.n}"></div><div class="bd"><h3>${x.n}</h3><small>${x.d||C[x.c]}</small><div class="price">${rp(x.p)}${x.u?" / "+x.u:""}</div><a class="btn" target="_blank" rel="noopener" href="${wa("(BLT) Halo dQueen Florist, saya tertarik dengan "+x.n+" ("+rp(x.p)+"). Apakah masih tersedia?")}">Pesan sekarang</a></div></article>`).join("");
 }
 tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;draw()}});
 draw();

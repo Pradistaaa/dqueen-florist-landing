@@ -1,8 +1,15 @@
-:root{--bg:#fbf6ef;--bg2:#f3e9dc;--ink:#2a0f16;--mut:#6b565a;--card:#fffdf9;--line:#e2d3bd;--gt:#86601c;--gold:#c9a35e;--wine:#3f0b1d;--wine2:#2a0612;--onw:#f8eddc;--onwm:#d9c3b8;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0610;--bg2:#230a15;--ink:#f6ebdc;--mut:#c4aca9;--card:#2a0e1a;--line:#4a2a33;--gt:#e3c88f}}
-:root[data-theme="dark"]{--bg:#1a0610;--bg2:#230a15;--ink:#f6ebdc;--mut:#c4aca9;--card:#2a0e1a;--line:#4a2a33;--gt:#e3c88f}
+:root{--bg:#fbf6ef;--bg2:#f3e9dc;--ink:#2a0f16;--mut:#6b565a;--card:#fffdf9;--line:#e2d3bd;--gt:#86601c;--gold:#c9a35e;--wine:#3f0b1d;--wine2:#2a0612;--onw:#f8eddc;--onwm:#d9c3b8;--sb-track:#ede1cf;--sb-thumb:#a88240;--sb-hover:#86601c;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0610;--bg2:#230a15;--ink:#f6ebdc;--mut:#c4aca9;--card:#2a0e1a;--line:#4a2a33;--gt:#e3c88f;--sb-track:#2c0f1c;--sb-thumb:#a37d44;--sb-hover:#d9b572;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a0610;--bg2:#230a15;--ink:#f6ebdc;--mut:#c4aca9;--card:#2a0e1a;--line:#4a2a33;--gt:#e3c88f;--sb-track:#2c0f1c;--sb-thumb:#a37d44;--sb-hover:#d9b572;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--sb-thumb) 65%,var(--line));border-radius:999px;border:2px solid transparent;background-clip:padding-box}
+::-webkit-scrollbar-thumb:hover{background:var(--sb-hover);border:2px solid transparent;background-clip:padding-box}
+::-webkit-scrollbar-button{display:none;width:0;height:0}
+::-webkit-scrollbar-corner{background:transparent}
+@supports not selector(::-webkit-scrollbar){html{scrollbar-width:thin;scrollbar-color:var(--sb-thumb) var(--bg)}}
 *{box-sizing:border-box;margin:0}
 body{font:400 16px/1.65 Jost,system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--wine);z-index:20}
@@ -59,7 +66,15 @@ section{padding:88px 0}
 .chips li{padding:.35rem .95rem;border:1px solid rgba(201,163,94,.55);border-radius:999px;font-size:.85rem}
 @media(max-width:860px){.promo{grid-template-columns:1fr;gap:20px;padding:34px 22px;text-align:center;margin-bottom:48px}.pt p{margin-left:auto;margin-right:auto}.chips{justify-content:center}}
 .tabs{display:flex;gap:.6rem;overflow-x:auto;padding:4px 2px 14px;margin-bottom:1.6rem;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{height:10px}
+.tabs::-webkit-scrollbar-track{background:var(--sb-track);border-radius:999px;box-shadow:inset 0 0 0 1px rgba(201,163,94,.2)}
+.tabs::-webkit-scrollbar-thumb{background:var(--sb-thumb);border-radius:999px;border:2px solid transparent;background-clip:padding-box}
+.tabs:hover::-webkit-scrollbar-thumb{background:var(--gold);border:2px solid transparent;background-clip:padding-box}
+.tabs::-webkit-scrollbar-thumb:hover,.tabs::-webkit-scrollbar-thumb:active{background:var(--sb-hover);border:2px solid transparent;background-clip:padding-box}
+.tabs::-webkit-scrollbar-button{display:none;width:0;height:0}
+@supports not selector(::-webkit-scrollbar){.tabs{scrollbar-width:thin;scrollbar-color:var(--sb-thumb) var(--sb-track)}}
 .tabs button{flex:none;padding:.55rem 1.2rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:.92rem;cursor:pointer;transition:all .2s}
+.tabs button:hover:not([aria-pressed="true"]){border-color:var(--gold)}
 .tabs button[aria-pressed="true"]{background:var(--wine);color:var(--onw);border-color:var(--wine)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:26px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:6px 6px 22px 22px;overflow:hidden;display:flex;flex-direction:column}

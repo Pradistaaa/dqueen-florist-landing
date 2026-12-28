@@ -26,6 +26,7 @@ const P=[
 {n:"Simbolis Papan Cek",c:"dekor",p:50000,u:"pcs",i:15,d:"Ukuran A3"},
 // produk baru
 {n:"Pita Peresmian Satu Pompom",c:"resmi",p:50000,f:"pita-peresmian-50",w:1,fit:1,d:"Pita peresmian berbahan spon\n1 warna 50.000\n2 warna 60.000\n3 warna 70.000"},
+{n:"Pita Peresmian Gemoi",c:"resmi",p:80000,f:"pita-peresmian-gemoi-80",d:"Berbahan pita satin · Diameter 15 cm · Free pita 2 m"},
 {n:"Pita Peresmian Jepang",c:"resmi",p:100000,f:"pita-peresmian-jepang-100",w:1,d:"Berbahan pita Jepang · Diameter 20 cm"},
 {n:"Pita Peresmian Donat",c:"resmi",p:125000,f:"pita-peresmian-donut-125",w:1},
 {n:"Pita Peresmian Gliter",c:"resmi",p:130000,f:"pita-peresmian-gliter-130",d:"Berbahan pita gliter · Diameter 30 cm"},
@@ -33,7 +34,7 @@ const P=[
 {n:"Pita Peresmian Juntai",c:"resmi",p:210000,f:"pita-peresmian-210",w:1},
 {n:"Paket Peresmian Lo Gue Hoki",c:"resmi",p:1000000,f:"paket-peresmian-1000",w:1,fit:1,d:"2 Standing Balon\n2 Pompom (bisa digeser)\n1 Gunting hias"},
 {n:"Paket Peresmian Pasti Hoki",c:"resmi",p:1200000,f:"paket-peresmian-1200",d:"2 Standing Flower\n3 Pompom\n1 Gunting hias"},
-{n:"Alat Pendukung Peresmian",c:"resmi",c2:"dekor",p:30000,ord:80000,f:"alat-peresmian",addon:1,tag:"Pelengkap Peresmian",pl:"Mulai Rp 30.000",items:[["Gunting Hias","Gunting + pita",30000],["Confetti Biasa","Panjang 30 cm",35000],["Nampan Hias","Beludru merah",80000]]},
+{n:"Alat Pendukung Peresmian",c:"resmi",c2:"dekor",p:30000,ord:85000,f:"alat-peresmian",addon:1,tag:"Pelengkap Peresmian",pl:"Mulai Rp 30.000",items:[["Gunting Hias","Gunting + pita",30000],["Confetti Biasa","Panjang 30 cm",35000],["Nampan Hias","Beludru merah",80000]]},
 {n:"Buket Wibi",c:"buket",p:100000,f:"buket-wibi",d:"Bunga fresh"},
 {n:"Buket Aster",c:"buket",p:199000,f:"bunga-aster-199",w:1,d:"Bunga segar"},
 {n:"Buket Wisuda Boneka",c:"buket",p:250000,f:"bunga-boneka-250",w:1},
